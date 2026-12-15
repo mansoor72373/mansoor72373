@@ -18,7 +18,8 @@
 
 - <img src="https://api.iconify.design/lucide/code-2.svg?color=%2358A6FF" width="18" height="18" alt="" /> Frontend Software Engineer with **2+ years of professional experience**
 - <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="18" height="18" alt="" /> I build **scalable, high-performance web applications**
-- <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2358A6FF" width="18" height="18" alt="" /> Currently working at **doAZ** as a Frontend Engineer
+- <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2358A6FF" width="18" height="18" alt="" /> Previously worked at **doAZ** as a Frontend Engineer
+- <img src="https://api.iconify.design/lucide/search.svg?color=%2358A6FF" width="18" height="18" alt="" /> Looking for **Full-Stack or Frontend Engineer** opportunities
 - <img src="https://api.iconify.design/lucide/telescope.svg?color=%2358A6FF" width="18" height="18" alt="" /> Personal project: **formchat**, a conversational form builder
 - <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2358A6FF" width="18" height="18" alt="" /> Based in **Islamabad, Pakistan**
 - <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%2358A6FF" width="18" height="18" alt="" /> Interested in **modern full-stack development and automation**
