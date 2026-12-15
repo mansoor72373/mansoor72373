@@ -56,23 +56,20 @@
 
 <div align="center">
 
-  <a href="https://github.com/mansoor72373/Gadget-Galaxy">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=Gadget-Galaxy&theme=tokyonight&hide_border=true" alt="Gadget-Galaxy repository" />
+  <a href="https://github.com/mansoor72373/formchat">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=formchat&theme=tokyonight&hide_border=true" alt="formchat repository" />
+  </a>
+  <a href="https://github.com/mansoor72373/Doctor-Pharmacy">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=Doctor-Pharmacy&theme=tokyonight&hide_border=true" alt="Doctor-Pharmacy repository" />
   </a>
   <a href="https://github.com/mansoor72373/Gadget-Craze">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=Gadget-Craze&theme=tokyonight&hide_border=true" alt="Gadget-Craze repository" />
   </a>
-  <a href="https://github.com/mansoor72373/Secureity-App">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=Secureity-App&theme=tokyonight&hide_border=true" alt="Secureity-App repository" />
-  </a>
-  <a href="https://github.com/mansoor72373/Bloging-Website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=Bloging-Website&theme=tokyonight&hide_border=true" alt="Bloging-Website repository" />
-  </a>
   <a href="https://github.com/mansoor72373/automation_app">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=automation_app&theme=tokyonight&hide_border=true" alt="automation_app repository" />
   </a>
-  <a href="https://github.com/mansoor72373/new_automation-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=new_automation-app&theme=tokyonight&hide_border=true" alt="new_automation-app repository" />
+  <a href="https://github.com/mansoor72373/my-motion-app">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=my-motion-app&theme=tokyonight&hide_border=true" alt="my-motion-app repository" />
   </a>
 
 </div>
