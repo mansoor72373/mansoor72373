@@ -16,7 +16,7 @@
 
 ## <img src="https://api.iconify.design/lucide/user-round.svg?color=%2358A6FF" width="24" height="24" alt="" /> About Me
 
-- <img src="https://api.iconify.design/lucide/code-2.svg?color=%2358A6FF" width="18" height="18" alt="" /> Frontend Software Engineer with **2+ years of professional experience**
+- <img src="https://api.iconify.design/lucide/code-2.svg?color=%2358A6FF" width="18" height="18" alt="" /> **Full-Stack Software Engineer (Frontend Focus)** with 2+ years of professional experience
 - <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="18" height="18" alt="" /> I build **scalable, high-performance web applications**
 - <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2358A6FF" width="18" height="18" alt="" /> Previously worked at **doAZ** as a Frontend Engineer
 - <img src="https://api.iconify.design/lucide/search.svg?color=%2358A6FF" width="18" height="18" alt="" /> Looking for **Full-Stack or Frontend Engineer** opportunities
