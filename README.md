@@ -14,27 +14,31 @@
 
 </div>
 
-## 🚀 About Me
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%2358A6FF" width="24" height="24" alt="" /> About Me
 
-- 👨‍💻 Frontend Software Engineer with **2+ years of professional experience**
-- 🚀 I build **scalable, high-performance web applications**
-- 💼 Currently working at **doAZ** as a Frontend Engineer
-- 🔭 Personal project: **formchat**, a conversational form builder
-- 📍 Based in **Islamabad, Pakistan**
-- 💡 Interested in **modern full-stack development and automation**
+- <img src="https://api.iconify.design/lucide/code-2.svg?color=%2358A6FF" width="18" height="18" alt="" /> Frontend Software Engineer with **2+ years of professional experience**
+- <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="18" height="18" alt="" /> I build **scalable, high-performance web applications**
+- <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2358A6FF" width="18" height="18" alt="" /> Currently working at **doAZ** as a Frontend Engineer
+- <img src="https://api.iconify.design/lucide/telescope.svg?color=%2358A6FF" width="18" height="18" alt="" /> Personal project: **formchat**, a conversational form builder
+- <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2358A6FF" width="18" height="18" alt="" /> Based in **Islamabad, Pakistan**
+- <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%2358A6FF" width="18" height="18" alt="" /> Interested in **modern full-stack development and automation**
 
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,ts,react,nodejs,postgresql,tailwind,git,github&theme=dark" alt="Next.js, TypeScript, React, Node.js, PostgreSQL, Tailwind CSS, Git, and GitHub" />
-</p>
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%2358A6FF" width="24" height="24" alt="" /> Tech Stack
 
 <p align="center">
-  <img width="48" height="48" src="https://cdn.simpleicons.org/drizzle/C5F74F" alt="Drizzle ORM" />
-  <img width="48" height="48" src="https://cdn.simpleicons.org/zod/3E67B1" alt="Zod" />
+  <img width="48" height="48" src="https://api.iconify.design/logos/nextjs-icon.svg" alt="Next.js" />
+  <img width="48" height="48" src="https://api.iconify.design/logos/typescript-icon.svg" alt="TypeScript" />
+  <img width="48" height="48" src="https://api.iconify.design/logos/react.svg" alt="React" />
+  <img width="48" height="48" src="https://api.iconify.design/logos/nodejs-icon.svg" alt="Node.js" />
+  <img width="48" height="48" src="https://api.iconify.design/logos/postgresql.svg" alt="PostgreSQL" />
+  <img width="48" height="48" src="https://api.iconify.design/logos/tailwindcss-icon.svg" alt="Tailwind CSS" />
+  <img width="48" height="48" src="https://api.iconify.design/logos/git-icon.svg" alt="Git" />
+  <img width="48" height="48" src="https://api.iconify.design/simple-icons/github.svg?color=%23FFFFFF" alt="GitHub" />
+  <img width="48" height="48" src="https://api.iconify.design/logos/drizzle.svg" alt="Drizzle ORM" />
+  <img width="48" height="48" src="https://api.iconify.design/logos/zod.svg" alt="Zod" />
 </p>
 
-## 📊 GitHub Statistics
+## <img src="https://api.iconify.design/lucide/chart-no-axes-column-increasing.svg?color=%2358A6FF" width="24" height="24" alt="" /> GitHub Statistics
 
 <div align="center">
 
@@ -47,7 +51,7 @@
 
 </div>
 
-## 📌 Popular Repositories
+## <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2358A6FF" width="24" height="24" alt="" /> Popular Repositories
 
 <div align="center">
 
@@ -72,7 +76,7 @@
 
 </div>
 
-## 📈 Contribution Activity
+## <img src="https://api.iconify.design/lucide/activity.svg?color=%2358A6FF" width="24" height="24" alt="" /> Contribution Activity
 
 <div align="center">
 
@@ -80,7 +84,7 @@
 
 </div>
 
-## 🤝 Connect With Me
+## <img src="https://api.iconify.design/lucide/users.svg?color=%2358A6FF" width="24" height="24" alt="" /> Connect With Me
 
 <p align="center">
   <a href="https://maaan.vercel.app">
@@ -98,6 +102,6 @@
 
 <div align="center">
 
-  <strong>Thanks for visiting! ⭐️ Consider following me for more projects.</strong>
+  <strong>Thanks for visiting! <img src="https://api.iconify.design/lucide/star.svg?color=%2358A6FF" width="16" height="16" alt="" /> Consider following me for more projects.</strong>
 
 </div>
