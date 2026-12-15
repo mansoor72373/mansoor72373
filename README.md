@@ -51,13 +51,38 @@
 
 </div>
 
-## 📌 Featured Projects
+## 📌 Popular Repositories
 
-| Project | Description | Tech |
-| --- | --- | --- |
-| [formchat](https://github.com/mansoor72373/formchat) | Conversational form builder with sharing, embedding, and response management | Next.js, TypeScript, PostgreSQL, Drizzle, Zod |
-| [Landing_Pages](https://github.com/mansoor72373/Landing_Pages) | A collection of modern, responsive landing page designs | React, Next.js, Tailwind CSS |
-| [Gadget-Craze](https://github.com/mansoor72373/Gadget-Craze) | E-commerce website for exploring and purchasing electronic gadgets | React, Vite |
+<div align="center">
+
+  <a href="https://github.com/mansoor72373/Gadget-Galaxy">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=Gadget-Galaxy&theme=tokyonight&hide_border=true" alt="Gadget-Galaxy repository" />
+  </a>
+  <a href="https://github.com/mansoor72373/Gadget-Craze">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=Gadget-Craze&theme=tokyonight&hide_border=true" alt="Gadget-Craze repository" />
+  </a>
+  <a href="https://github.com/mansoor72373/Secureity-App">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=Secureity-App&theme=tokyonight&hide_border=true" alt="Secureity-App repository" />
+  </a>
+  <a href="https://github.com/mansoor72373/Bloging-Website">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=Bloging-Website&theme=tokyonight&hide_border=true" alt="Bloging-Website repository" />
+  </a>
+  <a href="https://github.com/mansoor72373/automation_app">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=automation_app&theme=tokyonight&hide_border=true" alt="automation_app repository" />
+  </a>
+  <a href="https://github.com/mansoor72373/new_automation-app">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mansoor72373&repo=new_automation-app&theme=tokyonight&hide_border=true" alt="new_automation-app repository" />
+  </a>
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+  <img src="https://ghchart.rshah.org/58A6FF/mansoor72373" alt="Mansoor Ahmad's GitHub contribution chart" />
+
+</div>
 
 ## 🤝 Connect With Me
 
